@@ -1,7 +1,6 @@
 # SQL Course Registration Project
 
-- *Ad Soyad:* Xülya Babayeva
-- *Tələbə ID:* M2026200800
+- *Ad Soyad:* Xülya Babayeva,Ramile Qasimova,Nermin Aslanova
 - *DBMS:* MySQL 8
 
 ## Faylların işlədilmə ardıcıllığı
